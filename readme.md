@@ -5,21 +5,7 @@ This project demonstrates **three fundamental text summarization techniques**—
 
 Each technique is implemented in a **separate Jupyter Notebook** to clearly illustrate the differences in approach, scalability, and coherence.
 
----
 
-## 📂 Project Structure
-
-```
-
-.
-├── stuff_summarization.ipynb
-├── map_reduce_summarization.ipynb
-├── refine_summarization.ipynb
-├── apjspeech.pdf
-├── .env
-└── README.md
-
-````
 
 ---
 
@@ -117,12 +103,5 @@ This project helps understand:
 * How to process long documents safely using LLMs
 * Modern LangChain architecture (v1.x)
 
----
-
-## 📄 License
-
-This project is for educational purposes.
-
-```
 
 
