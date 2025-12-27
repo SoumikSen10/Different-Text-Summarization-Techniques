@@ -1,0 +1,19 @@
+Suppose you have a set of documents (PDFs, Notion pages, customer questions, etc.) and you want to summarize the content.
+
+
+LLMs are a great tool for this given their proficiency in understanding and synthesizing text.
+
+In the context of retrieval-augmented generation, summarizing text can help distill the information in a large number of retrieved documents to provide context for a LLM.
+
+Three ways for Text Summarization :
+
+    i) Stuff Document Chain Text Summarization : which simply concatenates documents into a prompt.
+
+    ii) Map-Reduce Text Summarization (for larger files) : which splits documents into batches, summarizes those, and then summarizes the summaries.
+       This can be done in two ways :
+         a) By using Single Prompt Template
+         b) By using Multiple Prompt Template
+
+    iii) Refine Chain Text Summarization : which updates a rolling summary be iterating over the documents in a sequence.
+
+
